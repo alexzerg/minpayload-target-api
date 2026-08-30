@@ -1,0 +1,10 @@
+{
+  "name": "minpayload-target-api",
+  "version": "1.0.0",
+  "private": false,
+  "type": "module",
+  "scripts": {
+    "lint": "node --check api/rebook.js && node --check lib/rebook.js",
+    "test": "node --test"
+  }
+}
